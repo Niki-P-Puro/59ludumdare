@@ -1,0 +1,9 @@
+{
+"TOTAL_MEMORY": 268435456,
+"dataUrl": "WEB02.data.unityweb",
+"asmCodeUrl": "WEB02.asm.code.unityweb",
+"asmMemoryUrl": "WEB02.asm.memory.unityweb",
+"asmFrameworkUrl": "WEB02.asm.framework.unityweb",
+"splashScreenStyle": "Dark",
+"backgroundColor": "#231F20"
+}
